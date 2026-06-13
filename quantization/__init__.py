@@ -1,0 +1,2 @@
+from .embedding_quantizer import EmbeddingQuantizer
+from .spatial_vq import SpatialVectorQuantizer
